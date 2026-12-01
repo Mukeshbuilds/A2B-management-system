@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --a2b-red: #A91D2B;
+    --a2b-deep-red: #781724;
+    --a2b-ivory: #F7F4ED;
+    --a2b-charcoal: #202329;
+    --a2b-gold: #C49A53;
+    --a2b-soft-grey: #E9E7E1;
+    --a2b-green: #25865A;
+    --a2b-orange: #D98A35;
+    --a2b-navy: #182235;
+  }
+
+  body {
+    background-color: #F7F4ED;
+    color: #202329;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EFECE4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C7C1B5;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A91D2B;
+}
+
+/* Editorial hairline borders and subtle architectural elevation */
+.nexus-panel {
+  background: #FFFFFF;
+  border: 1px solid #E2DDD3;
+  box-shadow: 0 1px 2px rgba(32, 35, 41, 0.04);
+}
+
+.nexus-panel-ivory {
+  background: #FAF8F3;
+  border: 1px solid #E2DDD3;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 2.2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
